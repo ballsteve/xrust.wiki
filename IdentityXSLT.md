@@ -21,8 +21,11 @@ Here is the stylesheet:
 To get this working, we need:
 
 * matching attributes
+* attribute pattern
 * attribute nodes
 * built-in templates
 * template priorities
 * xsl:copy element
+* Union XPath operator
+
 
