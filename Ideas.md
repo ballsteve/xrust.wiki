@@ -1,4 +1,4 @@
-# Ideas for [χrust](..)
+# Ideas for [χrust](Home)
 
 Version 0.30 of χrust uses traits to separate the XPath, XSLT and evaluator modules from the tree implementation. This is done in a polymorphic manner, using dynamic trait objects. The upside is that this allows different concrete types for trees to be used: e.g. a roxmltree tree may be used to read the XSL stylesheet, a libxml tree may be used for the primary source document and a json tree may be created as the result tree. The downside is that this incurs a runtime performance penalty.
 
