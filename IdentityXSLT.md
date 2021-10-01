@@ -4,6 +4,7 @@ The identity stylesheet takes a source XML document and produces as the result d
 
 Here is the stylesheet:
 
+```XSLT
 <xsl:stylesheet
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   version="3.0">
@@ -15,6 +16,7 @@ Here is the stylesheet:
   </xsl:template>
 
 </xsl:stylesheet>
+```
 
 To get this working, we need:
 
