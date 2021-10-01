@@ -1,4 +1,6 @@
-Welcome to the Xrust Wiki!
+Welcome to the χrust Wiki!
 
-[Ideas]
+* Current objective
+
+* [Ideas](Ideas) for the evolution of χrust
 
