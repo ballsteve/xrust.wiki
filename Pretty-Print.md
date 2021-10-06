@@ -23,8 +23,8 @@ is transformed into:
 
 The XSL stylesheet to do this is a variation on the [identity XSL stylesheet](IdentityXSLT). It does two additional things:
 
-Strip whitespace from the source document
-Indent the output
+1. Strip whitespace from the source document
+1. Indent the output
 
 The XSL stylesheet looks like this:
 
