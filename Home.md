@@ -6,5 +6,7 @@ Welcome to the χrust Wiki!
 
 * Next objective: [Get the pretty-printing stylesheet working](Pretty-Print)
 
-* [Ideas](Ideas) for the evolution of χrust
+Add your favourite XSL stylesheet to the [list of objectives](Objectives) for χrust.
+
+[Ideas](Ideas) for the evolution of χrust
 
