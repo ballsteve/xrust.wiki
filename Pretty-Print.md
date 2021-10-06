@@ -8,7 +8,8 @@ For example, this document:
 
 is transformed into:
 
-`<Test>
+```XML
+<Test>
   <data>
     <a>AAA</a>
     <b>BBB</b>
@@ -17,7 +18,8 @@ is transformed into:
     <a>AAA</a>
     <b>BBB</b>
   </data>
-</Test>`
+</Test>
+```
 
 The XSL stylesheet to do this is a variation on the [identity XSL stylesheet](IdentityXSLT). It does two additional things:
 
