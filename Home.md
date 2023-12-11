@@ -1,5 +1,7 @@
 Welcome to the χrust Wiki!
 
+* [Help wanted](Help)
+
 * Current objective: [Stylesheet parameters](Parameters)
 
 * **Mission Accomplished!** _2021-10-19_ This objective is now in the dev branch: [Get the pretty-printing stylesheet working](Pretty-Print)
