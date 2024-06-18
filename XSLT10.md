@@ -5,8 +5,8 @@ We're not going to implement XPath/XSLT 1.0 in full conformance with the W3C spe
 As of May 2024, these features are remaining:
 
 * XPath abbreviated syntax
-* modes
-* sorting
+* modes (done - in may-2024 branch)
+* sorting (done - in may-2024 branch)
 * document() function
 * Numbering: format-number() and xsl:number
 * attribute sets
