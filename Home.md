@@ -4,6 +4,8 @@ Welcome to the χrust Wiki!
 
 * Current objective: [XSLT 1.0 equivalence](XSLT10)
 
+* Next objective: [XSLT 2.0 equivalence](XSLT20)
+
 * **Mission Accomplished!** _2024-05-28_ This objective is now in the dev branch: [Stylesheet parameters](Parameters)
 
 * **Mission Accomplished!** _2021-10-19_ This objective is now in the dev branch: [Get the pretty-printing stylesheet working](Pretty-Print)
