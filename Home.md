@@ -2,9 +2,9 @@ Welcome to the χrust Wiki!
 
 * [Help wanted](Help)
 
-* Current objective: [XSLT 1.0 equivalence](XSLT10)
-
 * Next objective: [XSLT 2.0 equivalence](XSLT20)
+
+* **Mission Accomplished!** _2024_07_25_ This objective has been released: [XSLT 1.0 equivalence](XSLT10)
 
 * **Mission Accomplished!** _2024-05-28_ This objective is now in the dev branch: [Stylesheet parameters](Parameters)
 
